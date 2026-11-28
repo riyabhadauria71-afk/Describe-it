@@ -2,7 +2,7 @@
 
 **A private, on-device image explainer with a built-in chatbot.** Drop in a photo (or take one) and get alt text, a plain-language explanation of a label or receipt, or a full description. Then ask follow-up questions about the picture. The AI runs on your device through **Firebase AI Logic** (Gemini Nano in Chrome), so your photo does not have to leave your computer, and the app keeps working offline.
 
-> Demo video: _add link here_ · Live app / repo: _add link here_
+> Demo video: https://youtu.be/Bt9RdQGI6u8?si=_0s_CzEAky_ilJ9x · Live app / repo: https://github.com/riyabhadauria71-afk/Describe-it
 
 ## Why it exists
 Labels, receipts and packaging are hard to read for people with low vision, older adults, and anyone facing a language or jargon barrier. Those photos are often private (medicines, bills), so processing them on-device matters.
